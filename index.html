@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OTS – simulacija ispita</title>
+  <link rel="stylesheet" href="web/stil.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main>
+    <h1>Osnovi testiranja softvera – simulacija ispita</h1>
+    <section class="panel">
+      <h2>Web aplikacija RAF Forum</h2>
+      <p>Prijava: <code>sophiab</code> / <code>sophiabpass</code></p>
+      <p><a id="otvori-web" href="web/index.html">Otvori aplikaciju</a></p>
+    </section>
+    <br>
+    <section class="panel">
+      <h2>Mobilna aplikacija RAF Napojnica</h2>
+      <p>Android 7.0 ili noviji. Prijava nije potrebna.</p>
+      <p><a id="preuzmi-apk" href="mobile/RAF-Napojnica.apk" download>Preuzmi APK</a></p>
+    </section>
+    <br>
+    <section class="panel">
+      <h2>Startni paket</h2>
+      <p>Python modul, obe aplikacije, rezervni API, specifikacija, test plan, plan bezbednosti i performansi i šablon za bug report.</p>
+      <p><a id="preuzmi-paket" href="https://github.com">Preuzmi ZIP</a></p>
+    </section>
+  </main>
+  <script>
+    // Link ka ZIP-u se pravi iz adrese sajta, pa radi za svaki naziv repozitorijuma.
+    const nalog = location.hostname.split(".")[0];
+    const repo = location.pathname.split("/")[1];
+    if (location.hostname.endsWith("github.io")) {
+      document.getElementById("preuzmi-paket").href =
+        `https://github.com/${nalog}/${repo}/archive/refs/heads/main.zip`;
+    }
+  </script>
+</body>
+</html>

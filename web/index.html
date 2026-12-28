@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prijava | RAF Forum</title>
+  <link rel="stylesheet" href="stil.css">
+  <link rel="icon" href="data:,">
+</head>
+<body data-strana="prijava">
+  
+  <main>
+    <form id="forma-prijava" class="panel uzak" novalidate>
+      <h1>RAF Forum</h1>
+      <label for="korisnicko-ime">Korisničko ime</label>
+      <input id="korisnicko-ime" name="username" autocomplete="off">
+      <label for="lozinka">Lozinka</label>
+      <input id="lozinka" name="password" type="password">
+      <p id="greska" class="greska" role="alert"></p>
+      <button id="prijavi-se" type="submit">Prijavi se</button>
+    </form>
+  </main>
+  <script src="podesavanja.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Objave | RAF Forum</title>
+  <link rel="stylesheet" href="stil.css">
+  <link rel="icon" href="data:,">
+</head>
+<body data-strana="objave">
+  <header class="zaglavlje">
+    <a class="logo" href="objave.html">RAF Forum</a>
+    <nav>
+      <a id="nav-objave" href="objave.html">Objave</a>
+      <span id="pozdrav"></span>
+      <button id="odjava" class="sporedno" type="button">Odjava</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Objave</h1>
+    <div class="alati">
+      <form id="forma-pretraga">
+        <label for="pretraga">Pretraga</label>
+        <input id="pretraga" name="q" type="search">
+        <button id="dugme-pretraga" type="submit">Traži</button>
+      </form>
+      <div>
+        <label for="sortiranje">Sortiranje</label>
+        <select id="sortiranje">
+          <option value="">Podrazumevano</option>
+          <option value="naslov">Naslov: A–Z</option>
+          <option value="pregledi">Najviše pregleda</option>
+        </select>
+      </div>
+    </div>
+    <p id="greska" class="greska" role="alert"></p>
+    <p id="ucitavanje">Učitavanje...</p>
+    <div id="objave" class="mreza"></div>
+  </main>
+  <script src="podesavanja.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
