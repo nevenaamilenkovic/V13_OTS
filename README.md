@@ -33,7 +33,7 @@ http://localhost:8000/api.
 Mobilna aplikacija: paket `rs.raf.napojnica`, početna aktivnost
 `.GlavnaActivity`, Android 7.0 ili noviji.
 
-## Izvor podataka
+## Izvor podataka 
 
 `rezerva/podaci.json` sadrži podatke projekta DummyJSON
 (https://github.com/Ovi/DummyJSON, MIT licenca, Muhammad Ovi).
